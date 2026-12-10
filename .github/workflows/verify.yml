@@ -40,3 +40,20 @@ jobs:
       - name: Compile and lint the original Android source
         working-directory: android
         run: ./gradlew --no-daemon assembleRelease lintRelease
+      - name: Validate Chinese dictionary
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          d = json.loads(Path('android/app/src/main/assets/ui-translations.json').read_text())
+          assert d and all(len(v) >= 4 and isinstance(v[3], str) and v[3].strip() for v in d.values())
+          print(f'Validated {len(d)} Chinese entries')
+          PY
+      - name: Build installable debug APK
+        working-directory: android
+        run: ./gradlew --no-daemon assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Phone-MCP-zh-CN-debug
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
