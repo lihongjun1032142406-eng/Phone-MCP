@@ -1,0 +1,28 @@
+<resources>
+    <string name="update_pair_first">请先连接服务器。</string>
+    <string name="update_check_failed">检查更新失败，请重试。</string>
+    <string name="update_current">应用已是最新版本。</string>
+    <string name="update_start_session">安装前请先使用 Shizuku 启动会话。</string>
+    <string name="all_apps_default">默认允许所有应用和功能</string>
+    <string name="accessibility_description">允许 Phone MCP 在您启动的会话期间读取和控制已授权的应用。授权内容将发送至您的 MCP 服务器和 AI 客户端。密码会被遮蔽。您可以随时通过通知停止会话。</string>
+    <string name="preview_description">AI 控制的应用预览</string>
+    <string name="preview_handoff">接管此页面</string>
+    <string name="preview_close">关闭预览</string>
+    <string name="preview_active">AI 正在控制 · 仅供查看</string>
+    <string name="preview_stopped">预览已停止</string>
+    <string name="preview_unavailable">预览不可用</string>
+    <string name="preview_notification_action">查看应用</string>
+    <string name="preview_recent_title">AI 预览 · %1$s</string>
+    <string name="capture_button">捕获</string>
+    <string name="capture_image">截图（PNG）</string>
+    <string name="capture_video_start">开始录屏（无声音）</string>
+    <string name="capture_video_stop">停止并保存录像</string>
+    <string name="capture_recording">正在录制 %1$02d:%2$02d</string>
+    <string name="capture_image_saved">图片已保存至 Pictures/PhoneMCP。</string>
+    <string name="capture_video_saved">录像已保存至 Movies/PhoneMCP。</string>
+    <string name="capture_failed">捕获失败，AI 屏幕可能已不可用。</string>
+    <string name="capture_notification">AI 屏幕录制</string>
+    <string name="capture_notification_count">正在录制：%1$d</string>
+    <string name="capture_stop_all">停止所有录制</string>
+    <string name="capture_notifications_required">请允许通知权限，以便在后台录制。</string>
+</resources>
