@@ -1,0 +1,7 @@
+<resources>
+    <string name="preview_stop_control">停止 AI 控制</string>
+    <string name="agent_sessions">AI 会话</string>
+    <string name="agent_exclusive">此应用在当前 Android 用户配置中只有一个导航实例。</string>
+    <string name="agent_locally_stopped">已在此手机上停止 AI 控制。</string>
+    <string name="agent_allow_resume">重新允许 AI 控制</string>
+</resources>
